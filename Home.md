@@ -1,1 +1,1 @@
-Welcome to the Infinitum wiki!
+Welcome to the oficial Infinitum wiki!
