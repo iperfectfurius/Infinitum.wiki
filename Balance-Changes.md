@@ -3,7 +3,7 @@ Infinitum needs to balance Terraria vanilla in order to not overpower de player.
 Changes To all NPCs including bosses:(This can change in future)
 
 | Type | Life | Damage | Defense |
-|------|------|--------|---------|
+|------|------|:------:|:-------:|
 | Mob  | +25% | 10%    | +10%    |
 | Boss | +25% | 10%    | +10%    |
 
