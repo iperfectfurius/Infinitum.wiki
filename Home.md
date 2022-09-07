@@ -1,3 +1,5 @@
+<h3 align="center"> <img src="https://i.ibb.co/HqnwStc/icon.png" alt="icon" border="0" width="80"></h3>
+
 Welcome to the oficial Infinitum wiki! (Last Update [v0.79.13-alpha](https://github.com/iperfectfurius/Infinitum/releases/tag/v0.79.13-alpha))
 
 Infinitum is a RPG Mod which introduces a infinite player level for grinding. The player don't need to do anything speacial just play as normal playthrought.
