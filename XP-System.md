@@ -28,6 +28,13 @@ As mentioned before the player have a lot of sources to gain XP:
 
 #### Mining
 Mining is one of the early basic stuff that player can do.<br>
-For more details about vanilla ores go to the [Items page](https://github.com/iperfectfurius/Infinitum/wiki/Items).
+XP Values of Terraria ores are harcoded and followed as:
 
-All ores have a `1/175` chance to obtain a [Multiplier Star](https://github.com/iperfectfurius/Infinitum/wiki/Items) <img src="https://i.ibb.co/PDMvzfx/Multiplier-Star.png" height="22" alt="Multiplier-Star"  style="display: block; margin: 0 auto">
+##### Vanilla Tiles
+- All ores (included registeres modded ores) have a `0,0057% (1/175)` chance to obtain a [Multiplier Star](https://github.com/iperfectfurius/Infinitum/wiki/Items) <img src="https://i.ibb.co/PDMvzfx/Multiplier-Star.png" height="22" alt="Multiplier-Star"  style="display: block; margin: 0 auto">
+- All tiles have a `0.000228% (1/4375) chance to obtain a [Multiplier Star](https://github.com/iperfectfurius/Infinitum/wiki/Items) <img src="https://i.ibb.co/PDMvzfx/Multiplier-Star.png" height="22" alt="Multiplier-Star"  style="display: block; margin: 0 auto">
+
+##### Modded Mining
+- The formula XP for **Modded ores** if are registered as ore is: `Pickaxe Power to break * 0.5` and applies regular drop of [Multiplier Star](https://github.com/iperfectfurius/Infinitum/wiki/Items) <img src="https://i.ibb.co/PDMvzfx/Multiplier-Star.png" height="22" alt="Multiplier-Star"  style="display: block; margin: 0 auto"><br>
+- Ores not registered as ores or Tiles like Pots <img src="https://static.wikia.nocookie.net/terraria_gamepedia/images/5/54/Pot.png/revision/latest?cb=20161018104558&format=original" height="20">
+
