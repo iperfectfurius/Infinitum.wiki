@@ -2,7 +2,8 @@
 
 Welcome to the oficial Infinitum wiki! (Last Update [v0.79.13-alpha](https://github.com/iperfectfurius/Infinitum/releases/tag/v0.79.13-alpha))
 
-Infinitum is a RPG Mod which introduces a infinite player level for grinding. The player don't need to do anything speacial just play as normal playthrought.
+Infinitum is a RPG Mod which introduces a infinite player level for grinding. The player don't need to do anything speacial just play as normal playthrought.<br>
+This levels can be spend on direct buffs to player.(Damage, Reduced Mana Cost, Life Steal, etc...)
 
 # What features currently Infinitum have?
 
