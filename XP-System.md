@@ -1,8 +1,9 @@
 ## Introduction
-In Infinitum the player can gain XP and Multiplier XP to level up. Both are infinite and can be pushed whatever player want.<br>
+In Infinitum the player can gain XP and Multiplier XP to level up. Both are infinite and can be pushed whatever player want.
+<div> XP gained is displayed as CombatText under player character.<img src="https://i.ibb.co/j5V2ZWD/XP-Wiki.png" alt="XP-Wiki" height="18"></div>(Can be disabled with UI)<br>
 For now all XP is global, so if you play in multiplayer all XP that any player can gain is gained for all other players, but any player have their own `Multiplier XP` so only the base XP is send to the players.
 
-Infinitum has 2 types of levels, Actual level named as `Level` and total level wich is how much is spend on this set.
+Infinitum has 2 types of levels, Actual level named as `Level`(You can spend this for gain buffs) and `Total level` wich is how much is spend on this set.
 
 XP is applied following next formula: `XP * (XP Multiplier * Global Multiplier)`.<br>
 Global Multiplier can be modified by a `ModPrefix` of an item (and more items like potions, difficulty in future).
@@ -19,4 +20,14 @@ In order to gain XP or Multiplier XP the player can do a lot of stuff:
 * Level has a base XP of `60.000 XP` (Level 0).
 * Each level increases by `6 XP` or `0.0001% of Base XP`. Scale linearly.
 * Skill points required can scale different depending on what does that skill.
-* The player can create their own sets of skills and 
+* The player can create their own sets of skills and change it anytime with a hotkey.(c for default)
+
+## Sources
+
+As mentioned before the player have a lot of sources to gain XP:
+
+#### Mining
+Mining is one of the early basic stuff that player can do.<br>
+For more details about vanilla ores go to the [Items page](https://github.com/iperfectfurius/Infinitum/wiki/Items).
+
+All ores have a `1/175` chance to obtain a [Multiplier Star](https://github.com/iperfectfurius/Infinitum/wiki/Items) <img src="https://i.ibb.co/PDMvzfx/Multiplier-Star.png" height="22" alt="Multiplier-Star"  style="display: block; margin: 0 auto">
