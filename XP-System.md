@@ -10,7 +10,7 @@ XP is applied following next formula: `XP * (XP Multiplier * Global Multiplier)`
 Global Multiplier can be modified by a `ModPrefix` of an item (and more items like potions, difficulty in future).
 
 In order to gain XP or Multiplier XP the player can do a lot of stuff:
-* [Mining](https://github.com/iperfectfurius/Infinitum/wiki/Items).
+* [Mining](#Mining).
 * Exploration (Crystal Hearts, WoodCutting, Pots, etc...).
 * Destroying any Tile.
 * Killing any type of NPCs (including passive and friendly NPCs)
@@ -32,9 +32,37 @@ As mentioned before the player have a lot of sources to gain XP:
 Mining is one of the early basic stuff that player can do.<br>
 XP Values of Terraria ores are harcoded and followed as:
 
+<details>
+  <summary>XP Values</summary>
+
+|         Ore        |  XP  |
+|:------------------:|:----:|
+|       Copper       | 12.5 |
+|         Tin        | 12.5 |
+|        Lead        |  15  |
+|        Iron        |  15  |
+|       Silver       | 17.5 |
+|      Tungsten      |  20  |
+|        Gold        | 22.5 |
+|      Platinum      |  25  |
+|      Meteorite     | 27.5 |
+|      Demonite      |  30  |
+|      Crimtane      | 32.5 |
+|      Hellstone     |  35  |
+|       Cobalt       | 37.5 |
+|      Palladium     | 37.5 |
+|       Mythril      | 42.5 |
+|     Orichalcum     | 42.5 |
+|     Adamantite     | 47.5 |
+|      Titanium      | 47.5 |
+|     Chlorophyte    | 52.5 |
+| Lunar Ore/Luminite |  55  |
+
+</details>
+
 ##### Vanilla Tiles
 - All ores (included registeres modded ores) have a `0,0057% (1/175)` chance to obtain a [Multiplier Star](https://github.com/iperfectfurius/Infinitum/wiki/Items) <img src="https://i.ibb.co/PDMvzfx/Multiplier-Star.png" height="22" alt="Multiplier-Star"  style="display: block; margin: 0 auto">
-- All tiles have a `0.000228% (1/4375) chance to obtain a [Multiplier Star](https://github.com/iperfectfurius/Infinitum/wiki/Items) <img src="https://i.ibb.co/PDMvzfx/Multiplier-Star.png" height="22" alt="Multiplier-Star"  style="display: block; margin: 0 auto">
+- All tiles have a `0.000228% (1/4375)` chance to obtain a [Multiplier Star](https://github.com/iperfectfurius/Infinitum/wiki/Items) <img src="https://i.ibb.co/PDMvzfx/Multiplier-Star.png" height="22" alt="Multiplier-Star"  style="display: block; margin: 0 auto">
 
 ##### Modded Mining
 - The formula XP for **Modded ores** if are registered as ore is: `Pickaxe Power to break * 0.5` and applies regular drop of [Multiplier Star](https://github.com/iperfectfurius/Infinitum/wiki/Items) <img src="https://i.ibb.co/PDMvzfx/Multiplier-Star.png" height="22" alt="Multiplier-Star"  style="display: block; margin: 0 auto"><br>
