@@ -39,17 +39,14 @@ Chances of obtaining a [Multiplier Star](https://github.com/iperfectfurius/Infin
 
 |               Type              |       Chance       |
 |:-------------------------------:|:------------------:|
-| All Ores(Including Modded Ores) |   `0,57% (1/175)`  |
+| All [Ores](https://terraria.fandom.com/wiki/Ores?so=search)(Including Modded Ores) |   `0,57% (1/175)`  |
 |          [Life Crystal](https://terraria.fandom.com/wiki/Life_Crystal)       |  `12,5% (1/8)` * 4 |
-|        Any type of Altars       |  `8,3% (1/12)` * 4 |
-|         Any type of Orb         |   `25% (1/4)` * 4  |
-|           Vanilla Pots          |   `2% (1/50)` * 4  |
-|   Any Tile not mention before   | `0.0228% (1/4375)` |
+|        [Any type of Altars](https://terraria.fandom.com/wiki/Altars?so=search)       |  `8,3% (1/12)` * 4 |
+|         [Any type of Orb](https://terraria.fandom.com/wiki/Shadow_Orb?so=search)      |   `25% (1/4)` * 4  |
+|           [Vanilla Pots](https://terraria.fandom.com/wiki/Pot?so=search)       |   `2% (1/50)` * 4  |
+|   Any [Tile](https://terraria.fandom.com/wiki/Tile_IDs?so=search) not mention before   | `0.0228% (1/4375)` |
 
 </details>
-- All ores (included registered modded ores) have a `0,0057% (1/175)` chance to obtain a [Multiplier Star](https://github.com/iperfectfurius/Infinitum/wiki/Items) <img src="https://i.ibb.co/PDMvzfx/Multiplier-Star.png" height="22" alt="Multiplier-Star"  style="display: block; margin: 0 auto">
-
-- All tiles have a `0.000228% (1/4375)` chance to obtain a [Multiplier Star](https://github.com/iperfectfurius/Infinitum/wiki/Items) <img src="https://i.ibb.co/PDMvzfx/Multiplier-Star.png" height="22" alt="Multiplier-Star"  style="display: block; margin: 0 auto">
 
 XP Values of Terraria ores are hardcoded and followed as:
 
