@@ -11,7 +11,7 @@ Global Multiplier can be modified by a `ModPrefix` of an item (and more items li
 
 In order to gain XP or Multiplier XP the player can do a lot of stuff:
 * [Mining](#Mining--Exploring).
-* Exploration (Crystal Hearts, WoodCutting, Pots, etc...).
+* Exploration (Life Crystals, WoodCutting, Pots, etc...).
 * Destroying any Tile.
 * Killing any type of NPCs (including passive and friendly NPCs)
 * Killing boses in HardMode/Master Mode.
@@ -30,14 +30,14 @@ As mentioned before the player have a lot of sources to gain XP:
 
 #### Mining / Exploring
 Mining is one of the early basic stuff that player can do.<br>
-Chances of obtaining a [Multiplier Star](https://github.com/iperfectfurius/Infinitum/wiki/Items) <img src="https://i.ibb.co/PDMvzfx/Multiplier-Star.png" height="22" alt="Multiplier-Star"  style="display: block; margin: 0 auto"> from mining and exploring followed as:
+##### Vanilla Tiles
 
 <details>
-  <summary>Chances of Multiplier Star</summary>
+  <summary>Chances of Multiplier Star <img src="https://i.ibb.co/PDMvzfx/Multiplier-Star.png" height="22" alt="Multiplier-Star"  style="display: block; margin: 0 auto"></summary>
 
 <br>
 
-|               Type              |       Chance       |
+|               Type              |       Chance <img src="https://i.ibb.co/PDMvzfx/Multiplier-Star.png" height="22" alt="Multiplier-Star"  style="display: block; margin: 0 auto">       |
 |:-------------------------------:|:------------------:|
 | All [Ores](https://terraria.fandom.com/wiki/Ores?so=search)(Including Modded Ores) |   `0,57% (1/175)`  |
 |          [Life Crystal](https://terraria.fandom.com/wiki/Life_Crystal)       |  `12,5% (1/8)` * 4 |
@@ -79,8 +79,6 @@ XP Values of Terraria ores are hardcoded and followed as:
 | Lunar Ore/Luminite |  55  |
 
 </details>
-
-##### Vanilla Tiles
 
 
 ##### Modded Mining
