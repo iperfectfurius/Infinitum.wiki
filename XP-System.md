@@ -26,30 +26,11 @@ In order to gain XP or Multiplier XP the player can do a lot of stuff:
 
 ## Sources
 
-As mentioned before the player have a lot of sources to gain XP:
+As mentioned before the player have a lot of sources to `gain XP`:
 
 #### Mining / Exploring
 Mining is one of the early basic stuff that player can do.<br>
 ##### Vanilla Tiles
-
-<details>
-  <summary>Chances of Multiplier Star <img src="https://i.ibb.co/PDMvzfx/Multiplier-Star.png" height="22" alt="Multiplier-Star"  style="display: block; margin: 0 auto"></summary>
-
-<br>
-
-|               Type              |       Chance <img src="https://i.ibb.co/PDMvzfx/Multiplier-Star.png" height="22" alt="Multiplier-Star"  style="display: block; margin: 0 auto">       |
-|:-------------------------------:|:------------------:|
-| All [Ores](https://terraria.fandom.com/wiki/Ores?so=search)(Including Modded Ores) |   `0,57% (1/175)`  |
-|          [Life Crystal](https://terraria.fandom.com/wiki/Life_Crystal)       |  `12,5% (1/8)` * 4 |
-|        [Any type of Altars](https://terraria.fandom.com/wiki/Altars?so=search)       |  `8,3% (1/12)` * 4 |
-|         [Any type of Orb](https://terraria.fandom.com/wiki/Shadow_Orb?so=search)      |   `25% (1/4)` * 4  |
-|           [Vanilla Pots](https://terraria.fandom.com/wiki/Pot?so=search)       |   `2% (1/50)` * 4  |
-|   Any [Tile](https://terraria.fandom.com/wiki/Tile_IDs?so=search) not mention before   | `0.0228% (1/4375)` |
-
-</details>
-
-XP Values of Terraria ores are hardcoded and followed as:
-
 <details>
   <summary>Ore XP Values</summary>
 <br>
@@ -80,8 +61,26 @@ XP Values of Terraria ores are hardcoded and followed as:
 
 </details>
 
+<details>
+  <summary>Chances of Multiplier Star <img src="https://i.ibb.co/R048QpY/Multiplier-Star22-X22.png" alt="Multiplier-Star22-X22"> </summary>
+
+<br>
+
+|               Type              |       Chance <img src="https://i.ibb.co/R048QpY/Multiplier-Star22-X22.png" alt="Multiplier-Star22-X22">       |
+|:-------------------------------:|:------------------:|
+| All [Ores](https://terraria.fandom.com/wiki/Ores?so=search)(Including Modded Ores) |   `0,57% (1/175)`  |
+|          [Life Crystal](https://terraria.fandom.com/wiki/Life_Crystal)       |  `12,5% (1/8)` * 4 |
+|        [Any type of Altars](https://terraria.fandom.com/wiki/Altars?so=search)       |  `8,3% (1/12)` * 4 |
+|         [Any type of Orb](https://terraria.fandom.com/wiki/Shadow_Orb?so=search)      |   `25% (1/4)` * 4  |
+|           [Vanilla Pots](https://terraria.fandom.com/wiki/Pot?so=search)       |   `2% (1/50)` * 4  |
+|   Any [Tile](https://terraria.fandom.com/wiki/Tile_IDs?so=search) not mention before   | `0.0228% (1/4375)` |
+
+</details>
+
+<br>
 
 ##### Modded Mining
-- The formula XP for **Modded ores** if are registered as ore is: `Pickaxe Power to break * 0.5` and applies regular drop of [Multiplier Star](https://github.com/iperfectfurius/Infinitum/wiki/Items) <img src="https://i.ibb.co/PDMvzfx/Multiplier-Star.png" height="22" alt="Multiplier-Star"  style="display: block; margin: 0 auto"><br>
+- The XP formula for **Modded ores** if are registered as ore is: `Pickaxe Power to break * 0.5` and applies regular drop of [Multiplier Star](https://github.com/iperfectfurius/Infinitum/wiki/Items) <img src="https://i.ibb.co/R048QpY/Multiplier-Star22-X22.png" alt="Multiplier-Star22-X22"> <br>
 - Ores not registered as ores or Tiles like Pots <img src="https://static.wikia.nocookie.net/terraria_gamepedia/images/5/54/Pot.png/revision/latest?cb=20161018104558&format=original" height="20">
+- test
 
