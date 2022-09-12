@@ -10,7 +10,7 @@ XP is applied following next formula: `XP * (XP Multiplier * Global Multiplier)`
 Global Multiplier can be modified by a `ModPrefix` of an item (and more items like potions, difficulty in future).
 
 In order to gain XP or Multiplier XP the player can do a lot of stuff:
-* [Mining](#Mining).
+* [Mining](#Mining--Exploring).
 * Exploration (Crystal Hearts, WoodCutting, Pots, etc...).
 * Destroying any Tile.
 * Killing any type of NPCs (including passive and friendly NPCs)
@@ -28,12 +28,34 @@ In order to gain XP or Multiplier XP the player can do a lot of stuff:
 
 As mentioned before the player have a lot of sources to gain XP:
 
-#### Mining
+#### Mining / Exploring
 Mining is one of the early basic stuff that player can do.<br>
-XP Values of Terraria ores are harcoded and followed as:
+Chances of obtaining a [Multiplier Star](https://github.com/iperfectfurius/Infinitum/wiki/Items) <img src="https://i.ibb.co/PDMvzfx/Multiplier-Star.png" height="22" alt="Multiplier-Star"  style="display: block; margin: 0 auto"> from mining and exploring followed as:
 
 <details>
-  <summary>XP Values</summary>
+  <summary>Chances of Multiplier Star</summary>
+
+<br>
+
+|               Type              |       Chance       |
+|:-------------------------------:|:------------------:|
+| All Ores(Including Modded Ores) |   `0,57% (1/175)`  |
+|          [Life Crystal](https://terraria.fandom.com/wiki/Life_Crystal)       |  `12,5% (1/8)` * 4 |
+|        Any type of Altars       |  `8,3% (1/12)` * 4 |
+|         Any type of Orb         |   `25% (1/4)` * 4  |
+|           Vanilla Pots          |   `2% (1/50)` * 4  |
+|   Any Tile not mention before   | `0.0228% (1/4375)` |
+
+</details>
+- All ores (included registered modded ores) have a `0,0057% (1/175)` chance to obtain a [Multiplier Star](https://github.com/iperfectfurius/Infinitum/wiki/Items) <img src="https://i.ibb.co/PDMvzfx/Multiplier-Star.png" height="22" alt="Multiplier-Star"  style="display: block; margin: 0 auto">
+
+- All tiles have a `0.000228% (1/4375)` chance to obtain a [Multiplier Star](https://github.com/iperfectfurius/Infinitum/wiki/Items) <img src="https://i.ibb.co/PDMvzfx/Multiplier-Star.png" height="22" alt="Multiplier-Star"  style="display: block; margin: 0 auto">
+
+XP Values of Terraria ores are hardcoded and followed as:
+
+<details>
+  <summary>Ore XP Values</summary>
+<br>
 
 |         Ore        |  XP  |
 |:------------------:|:----:|
@@ -51,6 +73,7 @@ XP Values of Terraria ores are harcoded and followed as:
 |      Hellstone     |  35  |
 |       Cobalt       | 37.5 |
 |      Palladium     | 37.5 |
+|   [Sanjacobo's Ore](https://github.com/iperfectfurius/Infinitum/wiki/Items#Sanjacobos)  | 37.5 |
 |       Mythril      | 42.5 |
 |     Orichalcum     | 42.5 |
 |     Adamantite     | 47.5 |
@@ -61,8 +84,7 @@ XP Values of Terraria ores are harcoded and followed as:
 </details>
 
 ##### Vanilla Tiles
-- All ores (included registeres modded ores) have a `0,0057% (1/175)` chance to obtain a [Multiplier Star](https://github.com/iperfectfurius/Infinitum/wiki/Items) <img src="https://i.ibb.co/PDMvzfx/Multiplier-Star.png" height="22" alt="Multiplier-Star"  style="display: block; margin: 0 auto">
-- All tiles have a `0.000228% (1/4375)` chance to obtain a [Multiplier Star](https://github.com/iperfectfurius/Infinitum/wiki/Items) <img src="https://i.ibb.co/PDMvzfx/Multiplier-Star.png" height="22" alt="Multiplier-Star"  style="display: block; margin: 0 auto">
+
 
 ##### Modded Mining
 - The formula XP for **Modded ores** if are registered as ore is: `Pickaxe Power to break * 0.5` and applies regular drop of [Multiplier Star](https://github.com/iperfectfurius/Infinitum/wiki/Items) <img src="https://i.ibb.co/PDMvzfx/Multiplier-Star.png" height="22" alt="Multiplier-Star"  style="display: block; margin: 0 auto"><br>
