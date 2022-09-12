@@ -1,9 +1,10 @@
 ## Introduction
 In Infinitum the player can gain XP and Multiplier XP to level up. Both are infinite and can be pushed whatever player want.
-<div> XP gained is displayed as CombatText under player character.<img src="https://i.ibb.co/j5V2ZWD/XP-Wiki.png" alt="XP-Wiki" height="18"></div>(Can be disabled with UI)<br>
-For now all XP is global, so if you play in multiplayer all XP that any player can gain is gained for all other players, but any player have their own `Multiplier XP` so only the base XP is send to the players.
+<div> XP gained is displayed as CombatText under player character.<img src="https://i.ibb.co/j5V2ZWD/XP-Wiki.png" alt="XP-Wiki" height="18">(Can be disabled with UI)</div><br>
 
-Infinitum has 2 types of levels, Actual level named as `Level`(You can spend this for gain buffs) and `Total level` wich is how much is spend on this set.
+For now all **XP** is **global**, so if you play in multiplayer all XP that any player can gain is gained for all other players, but any player have their own `Multiplier XP` so only the base XP is send to the players.
+
+Infinitum has 2 types of levels, **Actual level** named as `Level`(You can spend this for gain buffs) and `Total level` wich is how much is spend on this set.
 
 XP is applied following next formula: `XP * (XP Multiplier * Global Multiplier)`.<br>
 Global Multiplier can be modified by a `ModPrefix` of an item (and more items like potions, difficulty in future).
@@ -12,6 +13,7 @@ In order to gain XP or Multiplier XP the player can do a lot of stuff:
 * [Mining](https://github.com/iperfectfurius/Infinitum/wiki/Items).
 * Exploration (Crystal Hearts, WoodCutting, Pots, etc...).
 * Destroying any Tile.
+* Killing any type of NPCs (including passive and friendly NPCs)
 * Killing boses in HardMode/Master Mode.
 * Fishing.
 
@@ -19,7 +21,7 @@ In order to gain XP or Multiplier XP the player can do a lot of stuff:
 
 * Level has a base XP of `60.000 XP` (Level 0).
 * Each level increases by `6 XP` or `0.0001% of Base XP`. Scale linearly.
-* Skill points required can scale different depending on what does that skill.
+* Skill points required can scale different depending on what does that [Skill](https://github.com/iperfectfurius/Infinitum/wiki/Skills-buffs).
 * The player can create their own sets of skills and change it anytime with a hotkey.(c for default)
 
 ## Sources
