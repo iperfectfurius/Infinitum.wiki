@@ -82,10 +82,10 @@ Mining is one of the early basic stuff that player can do.<br>
 | All [Ores](https://terraria.fandom.com/wiki/Ores?so=search)(Including Modded Ores) |   `0,57% (1/175)`  |   |
 | All [Trees](https://terraria.fandom.com/wiki/Trees?so=search)(Not Including Modded Trees) |   `0,28% (1/350)`  |    |
 |   [Sanjacobo's Ore](https://github.com/iperfectfurius/Infinitum/wiki/Items#Sanjacobos)  | `0,57% (1/175)` + `1% (1/100)` |  52.5  |
-|          [Life Crystal](https://terraria.fandom.com/wiki/Life_Crystal)       |  `12,5% (1/8)` * 4 |   500  |
-|        [Any type of Altars](https://terraria.fandom.com/wiki/Altars?so=search)       |  `8,3% (1/12)` * 4 |   500   |
-|         [Any type of Orb](https://terraria.fandom.com/wiki/Shadow_Orb?so=search)      |   `25% (1/4)` * 4  |    250   |
-|           [Vanilla Pots](https://terraria.fandom.com/wiki/Pot?so=search)       |   `2% (1/50)` * 4  |   7.5   |
+|          [Life Crystal](https://terraria.fandom.com/wiki/Life_Crystal)       |  `12,5% (1/8)` * 4 |   2000  |
+|        [Any type of Altars](https://terraria.fandom.com/wiki/Altars?so=search)       |  `8,3% (1/12)` * 4 |   2000    |
+|         [Any type of Orb](https://terraria.fandom.com/wiki/Shadow_Orb?so=search)      |   `25% (1/4)` * 4  |    1000  |
+|           [Vanilla Pots](https://terraria.fandom.com/wiki/Pot?so=search)       |   `2% (1/50)` * 4  |   30   |
 |   Any [Tile](https://terraria.fandom.com/wiki/Tile_IDs?so=search) not mention before   | `0.0228% (1/4375)` |   0   |
 
 </details>
