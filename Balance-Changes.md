@@ -11,4 +11,4 @@ Defense is coded as int in Terraria, so only mobs that have more or equal than 1
 
 Probably in future this changes for every player currently in game, Terraria balance turns to be more easy when more players have.
 
-[XP](https://github.com/iperfectfurius/Infinitum/wiki/XP-System) is based on the final 
+[XP](https://github.com/iperfectfurius/Infinitum/wiki/XP-System) is based after balance changes.
