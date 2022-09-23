@@ -4,7 +4,7 @@ For now buffs are more focus on combat that why [Balance Changes](https://github
 ## Skills 
 
 All skills have their own `Cost`, `Multiply Cost`, `Effectiveness` and `Max Level` to be balanced.<br>
-Each level increases cost for next level on same skill. Cost is calculated following next formula: `BaseCost + ((BaseCost * MultiplierCost) * SkillLevel)`
+Each level increases cost for next level on same skill. Cost is calculated following next formula:<br> `BaseCost + ((BaseCost * MultiplierCost) * SkillLevel)`
 <details> <summary>Skill List</summary>
 
 | Name | Base Cost(In levels) | Multiplier Cost | Effect | Max Level |
