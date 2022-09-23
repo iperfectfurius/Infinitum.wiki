@@ -5,7 +5,6 @@ For now buffs are more focus on combat that why [Balance Changes](https://github
 
 All skills have their own `Cost`, `Multiply Cost`, `Effectiveness` and `Max Level` to be balanced.<br>
 Each level increases cost for next level on same skill. Cost is calculated following next formula:<br> `BaseCost + ((BaseCost * MultiplierCost) * SkillLevel)`
-<details> <summary>Skill List</summary>
 
 | Name | Base Cost(In levels) | Multiplier Cost | Effect | Max Level |
 |:---:|:---:|:---:|:---:|:---:|
@@ -22,6 +21,6 @@ Each level increases cost for next level on same skill. Cost is calculated follo
 | Ranged Damage | 60 | 5%(3) | 1% | 9999 |
 | Reduce Mana Consumption | 60 | 5%(3) | 1% | 99 |
 | Summon Capacity | 1250 | 100%(1250) | +1 | 9999 |
-| Sumon Damage | 60 | 5%(3) | 1% | 9999 | </details><br>
+| Sumon Damage | 60 | 5%(3) | 1% | 9999 |
 
 
