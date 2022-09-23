@@ -11,7 +11,7 @@ Each level increases cost for next level on same skill. Cost is calculated follo
 |:---:|:---:|:---:|:---:|:---:|
 | Ammo Consumption | 125 | 5%(6.25) | -1% | 9999 |
 | Defense | 250 | 5%(12.5) | +1 | 9999 |
-| Global Critical Chance(All Clases) | 250 | 5%(12.5) | +1% | 99 |
+| Global Critical Chance(All Clases(No Modded)) | 250 | 5%(12.5) | +1% | 99 |
 | Life Regen | 125 | 5%(6.25) | +0.133/s | 9999 |
 | Life Steal | 125 | 10%(12.5) | +0.025% | 9999 |
 | Magic Damage | 60 | 5%(3) | +1% | 9999 |
