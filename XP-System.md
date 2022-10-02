@@ -22,10 +22,10 @@ In order to gain XP or Multiplier XP the player can do a lot of stuff:
 * Killing boses in HardMode/Master Mode.
 * Fishing.
 
-## Leveling ([v0.79.13-alpha](https://github.com/iperfectfurius/Infinitum/releases/tag/v0.79.13-alpha))
+## Leveling ([v0.81.2-alpha](https://github.com/iperfectfurius/Infinitum/releases/tag/v0.81.2-alpha))
 
 * Level has a base XP of `30.000 XP` (Level 0).
-* Each level increases by `12 XP` or `0.004% of Base XP`. Scale linearly.
+* Each level increases by `12 XP` or `0.04% of Base XP`. Scale linearly.
 * Skill points required can scale different depending on what does that [Skill](https://github.com/iperfectfurius/Infinitum/wiki/Skills-buffs).
 * The player can create their own sets of skills and change it anytime with a hotkey.(c for default)
 
@@ -73,27 +73,27 @@ Mining is one of the early basic stuff that player can do.<br>
 </details>
 
 <details>
-<summary>Chances of Multiplier Star <img src="https://i.ibb.co/R048QpY/Multiplier-Star22-X22.png" alt="Multiplier-Star22-X22"> </summary>
+<summary>Chances of Stars <img src="https://i.ibb.co/R048QpY/Multiplier-Star22-X22.png" alt="Multiplier-Star22-X22"> <img src="https://i.ibb.co/XyjVhmx/ExpStar.png" alt="ExpStar" height="22"> <br> </summary>
 
 <br>
 
-|               Type              |       Chance <img src="https://i.ibb.co/R048QpY/Multiplier-Star22-X22.png" alt="Multiplier-Star22-X22">       |   XP |
-|:-------------------------------:|:------------------:|:---------------:|
-| All [Ores](https://terraria.fandom.com/wiki/Ores?so=search)(Including Modded Ores) |   `0,57% (1/175)`  |   |
-| All [Trees](https://terraria.fandom.com/wiki/Trees?so=search)(Not Including Modded Trees) |   `0,28% (1/350)`  |    |
-|   [Sanjacobo's Ore](https://github.com/iperfectfurius/Infinitum/wiki/Items#Sanjacobos)  | `0,57% (1/175)` + `1% (1/100)` |  52.5  |
-|          [Life Crystal](https://terraria.fandom.com/wiki/Life_Crystal)       |  `12,5% (1/8)` * 4 |   2000  |
-|        [Any type of Altars](https://terraria.fandom.com/wiki/Altars?so=search)       |  `8,3% (1/12)` * 4 |   2000    |
-|         [Any type of Orb](https://terraria.fandom.com/wiki/Shadow_Orb?so=search)      |   `25% (1/4)` * 4  |    1000  |
-|           [Vanilla Pots](https://terraria.fandom.com/wiki/Pot?so=search)       |   `2% (1/50)` * 4  |   30   |
-|   Any [Tile](https://terraria.fandom.com/wiki/Tile_IDs?so=search) not mention before   | `0.0228% (1/4375)` |   0   |
+|               Type              |       Chance <img src="https://i.ibb.co/R048QpY/Multiplier-Star22-X22.png" alt="Multiplier-Star22-X22">       | Chance <img src="https://i.ibb.co/XyjVhmx/ExpStar.png" alt="ExpStar" height="22"><br> |   XP |
+|:-------------------------------:|:------------------:|:---------------:|:---------------:|
+| All [Ores](https://terraria.fandom.com/wiki/Ores?so=search)(Including Modded Ores) |   `0,57% (1/175)`  | `0,13% (1/750)` |
+| All [Trees](https://terraria.fandom.com/wiki/Trees?so=search)(Not Including Modded Trees) |   `0,40% (1/250)`  |  `0,08% (1/1250)`  |    |
+|   [Sanjacobo's Ore](https://github.com/iperfectfurius/Infinitum/wiki/Items#Sanjacobos)  | `0,57% (1/175)` + `1% (1/100)` |  `0,13% (1/750)` + `0,22% (1/450)`  |  52.5  |
+|          [Life Crystal](https://terraria.fandom.com/wiki/Life_Crystal)       |  `12,5% (1/8)` * 4 |  `1% (1/100)` * 4   |   2000  |
+|        [Any type of Altars](https://terraria.fandom.com/wiki/Altars?so=search)       |  `8,3% (1/12)` * 4 |  `0,50% (1/200)` * 4  |   2000    |
+|         [Any type of Orb](https://terraria.fandom.com/wiki/Shadow_Orb?so=search)      |   `25% (1/4)` * 4  |  `0,66% (1/150)` * 4  |    1000  |
+|           [Vanilla Pots](https://terraria.fandom.com/wiki/Pot?so=search)       |   `2% (1/50)` * 4  | `0,4% (1/200)` * 4   |   30   |
+|   Any [Tile](https://terraria.fandom.com/wiki/Tile_IDs?so=search) not mention before   | `0.0228% (1/4375)` |  `0,01% (1/10.000)`  |   0   |
 
 </details>
 
 <br>
 
 #### Modded Mining
-- The XP formula for **Modded ores** if are registered as ore is: `Pickaxe Power to break * 0.5` and applies regular drop of [Multiplier Star](https://github.com/iperfectfurius/Infinitum/wiki/Items) <img src="https://i.ibb.co/R048QpY/Multiplier-Star22-X22.png" alt="Multiplier-Star22-X22"> <br>
+- The XP formula for **Modded ores** if are registered as ore is: `Pickaxe Power to break * 0.5` and applies regular drop of [Multiplier Star](https://github.com/iperfectfurius/Infinitum/wiki/Items) <img src="https://i.ibb.co/R048QpY/Multiplier-Star22-X22.png" alt="Multiplier-Star22-X22"> and [Exp Star](https://github.com/iperfectfurius/Infinitum/wiki/Items)<img src="https://i.ibb.co/XyjVhmx/ExpStar.png" alt="ExpStar" height="22">. <br>
 - Ores not registered as ores or Tiles like Pots <img src="https://static.wikia.nocookie.net/terraria_gamepedia/images/5/54/Pot.png/revision/latest?cb=20161018104558&format=original" height="20"> that have light when [Spelunker](https://terraria.fandom.com/wiki/Spelunker_Potion?so=search) is active give **1 Base XP**.
 
 ### Woodcutting
@@ -160,10 +160,11 @@ Then we apply the multipliers formula: `13.23 * (1.365 * 1)` = **18.06 XP** (Dis
 
 #### Bosses
 
-In normal mode all bosses give nothing more than XP when die. However in Expert/Master Mode all [Treasure Bags](https://terraria.fandom.com/wiki/Treasure_Bag) give 1 [Mini Exp Star](https://github.com/iperfectfurius/Infinitum/wiki/Items#Mini-EXP-Star) <img src="https://i.ibb.co/bB55z2H/Mini-Exp-Star.png" alt="Mini-Exp-Star" height="22" >.<br>
+In normal mode all bosses give nothing more than XP when die. However in Expert/Master Mode all [Treasure Bags](https://terraria.fandom.com/wiki/Treasure_Bag) give 1 [Mini Exp Star](https://github.com/iperfectfurius/Infinitum/wiki/Items#Mini-EXP-Star) <img src="https://i.ibb.co/GTqp524/Mini-Exp-Star.png" alt="Mini-Exp-Star" border="0" height="22">.<br>
 Bosses that have multiple parts count as many parts they have. So not always more difficult bosses give more XP.
 
 ### Fishing
+**Outdated**
 
 Fishing XP depends on the looted items when catch anything.<br>
 **XP formula** for fishing is: `(((FishRarity * 5) + 1 )* 3.5) + (FishValue / 250)) * Quantity` 
