@@ -25,7 +25,7 @@ In order to gain XP or Multiplier XP the player can do a lot of stuff:
 ## Leveling ([v0.81.2-alpha](https://github.com/iperfectfurius/Infinitum/releases/tag/v0.81.2-alpha))
 
 * Level has a base XP of `30.000 XP` (Level 0).
-* Each level increases by `12 XP` or `0.04% of Base XP`. Scale linearly.
+* Each level increases by `15 XP` or `0.05% of Base XP`. Scale linearly.
 * Skill points required can scale different depending on what does that [Skill](https://github.com/iperfectfurius/Infinitum/wiki/Skills-buffs).
 * The player can create their own sets of skills and change it anytime with a hotkey.(c for default)
 
