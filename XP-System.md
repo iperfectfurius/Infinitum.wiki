@@ -81,7 +81,7 @@ Mining is one of the early basic stuff that player can do.<br>
 |:-------------------------------:|:------------------:|:---------------:|:---------------:|
 | All [Ores](https://terraria.fandom.com/wiki/Ores?so=search)(Including Modded Ores) |   `0,57% (1/175)`  | `0,13% (1/750)` |
 | All [Trees](https://terraria.fandom.com/wiki/Trees?so=search)(Not Including Modded Trees) |   `0,40% (1/250)`  |  `0,08% (1/1250)`  |    |
-|   [Sanjacobo's Ore](https://github.com/iperfectfurius/Infinitum/wiki/Items#Sanjacobos)  | `0,57% (1/175)` + `1% (1/100)` |  `0,13% (1/750)` + `0,22% (1/450)`  |  52.5  |
+|   [Sanjacobo's Ore](https://github.com/iperfectfurius/Infinitum/wiki/Items#Sanjacobos)  | `0,57% (1/175)` + `1% (1/100)` |  `0,13% (1/750)` + `0,18% (1/550)`  |  52.5  |
 |          [Life Crystal](https://terraria.fandom.com/wiki/Life_Crystal)       |  `12,5% (1/8)` * 4 |  `1% (1/100)` * 4   |   2000  |
 |        [Any type of Altars](https://terraria.fandom.com/wiki/Altars?so=search)       |  `8,3% (1/12)` * 4 |  `0,50% (1/200)` * 4  |   2000    |
 |         [Any type of Orb](https://terraria.fandom.com/wiki/Shadow_Orb?so=search)      |   `25% (1/4)` * 4  |  `0,66% (1/150)` * 4  |    1000  |
