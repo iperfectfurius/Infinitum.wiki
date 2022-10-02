@@ -33,7 +33,7 @@ In order to gain XP or Multiplier XP the player can do a lot of stuff:
 
 As mentioned before the player have a lot of sources to `gain XP`:
 
-### Mining / Exploring
+### Mining / Exploring 
 Mining is one of the early basic stuff that player can do.<br>
 #### Vanilla Tiles
 <details>
@@ -73,7 +73,7 @@ Mining is one of the early basic stuff that player can do.<br>
 </details>
 
 <details>
-<summary>Chances of Stars <img src="https://i.ibb.co/R048QpY/Multiplier-Star22-X22.png" alt="Multiplier-Star22-X22"> <img src="https://i.ibb.co/XyjVhmx/ExpStar.png" alt="ExpStar" height="22"> <br> </summary>
+<summary>Chances of Stars <img src="https://i.ibb.co/R048QpY/Multiplier-Star22-X22.png" alt="Multiplier-Star22-X22"> <img src="https://i.ibb.co/XyjVhmx/ExpStar.png" alt="ExpStar" height="22">(partially outdated) <br> </summary>
 
 <br>
 
