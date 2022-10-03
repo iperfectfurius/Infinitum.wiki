@@ -1,4 +1,4 @@
-<h3 align="center" width="80"> <img src="https://i.ibb.co/HqnwStc/icon.png" alt="icon" border="0" width="80"></h3>
+<h3 align="center" width="80"> <img src="https://i.ibb.co/FgcpgDx/icon.png" alt="icon" border="0"></h3>
 
 Welcome to the oficial Infinitum wiki! (Last Wiki Update [v0.81.2-alpha](https://github.com/iperfectfurius/Infinitum/releases/tag/v0.81.2-alpha))
 
