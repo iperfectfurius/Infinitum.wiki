@@ -33,7 +33,7 @@ In order to gain XP or Multiplier XP the player can do a lot of stuff:
 
 As mentioned before the player have a lot of sources to `gain XP`:
 
-### Mining / Exploring 
+### Mining / Exploring
 Mining is one of the early basic stuff that player can do.<br>
 #### Vanilla Tiles
 <details>
@@ -73,20 +73,20 @@ Mining is one of the early basic stuff that player can do.<br>
 </details>
 
 <details>
-<summary>Chances of Stars <img src="https://i.ibb.co/R048QpY/Multiplier-Star22-X22.png" alt="Multiplier-Star22-X22"> <img src="https://i.ibb.co/XyjVhmx/ExpStar.png" alt="ExpStar" height="22">(partially outdated) <br> </summary>
+<summary>Chances of Stars <img src="https://i.ibb.co/R048QpY/Multiplier-Star22-X22.png" alt="Multiplier-Star22-X22"> <img src="https://i.ibb.co/XyjVhmx/ExpStar.png" alt="ExpStar" height="22"> <br> </summary>
 
 <br>
 
 |               Type              |       Chance <img src="https://i.ibb.co/R048QpY/Multiplier-Star22-X22.png" alt="Multiplier-Star22-X22">       | Chance <img src="https://i.ibb.co/XyjVhmx/ExpStar.png" alt="ExpStar" height="22"><br> |   XP |
 |:-------------------------------:|:------------------:|:---------------:|:---------------:|
-| All [Ores](https://terraria.fandom.com/wiki/Ores?so=search)(Including Modded Ores) |   `0,57% (1/175)`  | `0,13% (1/750)` |
-| All [Trees](https://terraria.fandom.com/wiki/Trees?so=search)(Not Including Modded Trees) |   `0,40% (1/250)`  |  `0,08% (1/1250)`  |    |
-|   [Sanjacobo's Ore](https://github.com/iperfectfurius/Infinitum/wiki/Items#Sanjacobos)  | `0,57% (1/175)` + `1% (1/100)` |  `0,13% (1/750)` + `0,18% (1/550)`  |  52.5  |
+| All [Ores](https://terraria.fandom.com/wiki/Ores?so=search)(Including Modded Ores) |   `0,57% (1/175)`  | `0,04% (1/2500)` |
+| All [Trees](https://terraria.fandom.com/wiki/Trees?so=search)(Not Including Modded Trees) |   `0,40% (1/250)`  |  `0,028% (1/3500)`  |    |
+|   [Sanjacobo's Ore](https://github.com/iperfectfurius/Infinitum/wiki/Items#Sanjacobos)  | `0,57% (1/175)` + `1% (1/100)` |  `0,04% (1/2500)` + `0,05% (1/2000)`  |  52.5  |
 |          [Life Crystal](https://terraria.fandom.com/wiki/Life_Crystal)       |  `12,5% (1/8)` * 4 |  `1% (1/100)` * 4   |   2000  |
-|        [Any type of Altars](https://terraria.fandom.com/wiki/Altars?so=search)       |  `8,3% (1/12)` * 4 |  `0,50% (1/200)` * 4  |   2000    |
-|         [Any type of Orb](https://terraria.fandom.com/wiki/Shadow_Orb?so=search)      |   `25% (1/4)` * 4  |  `0,66% (1/150)` * 4  |    1000  |
-|           [Vanilla Pots](https://terraria.fandom.com/wiki/Pot?so=search)       |   `2% (1/50)` * 4  | `0,4% (1/200)` * 4   |   30   |
-|   Any [Tile](https://terraria.fandom.com/wiki/Tile_IDs?so=search) not mention before   | `0.0228% (1/4375)` |  `0,01% (1/10.000)`  |   0   |
+|        [Any type of Altars](https://terraria.fandom.com/wiki/Altars?so=search)       |  `8,3% (1/12)` * 4 |  `0,25% (1/400)` * 4  |   2000    |
+|         [Any type of Orb](https://terraria.fandom.com/wiki/Shadow_Orb?so=search)      |   `25% (1/4)` * 4  |  `0,40% (1/250)` * 4  |    1000  |
+|           [Vanilla Pots](https://terraria.fandom.com/wiki/Pot?so=search)       |   `2% (1/50)` * 4  | `0,20% (1/500)` * 4   |   30   |
+|   Any [Tile](https://terraria.fandom.com/wiki/Tile_IDs?so=search) not mention before   | `0.0228% (1/4375)` |  `0,004% (1/25.000)`  |   0   |
 
 </details>
 
@@ -164,7 +164,15 @@ In normal mode all bosses give nothing more than XP when die. However in Expert/
 Bosses that have multiple parts count as many parts they have. So not always more difficult bosses give more XP.
 
 ### Fishing
-**Outdated**
 
 Fishing XP depends on the looted items when catch anything.<br>
-**XP formula** for fishing is: `(((FishRarity * 5) + 1 )* 3.5) + (FishValue / 250)) * Quantity` 
+**XP formula** for fishing is: `(((FishRarity * 5) + 1 )* 3.5) + (FishValue / 250)) * Quantity` .
+
+<details>
+<summary>Chances of Multipliers Stars <img src="https://i.ibb.co/R048QpY/Multiplier-Star22-X22.png" alt="Multiplier-Star22-X22"> </summary>
+
+| Name | Chance |
+|:---:|:---:|
+|<img src="https://i.ibb.co/R048QpY/Multiplier-Star22-X22.png" alt="Multiplier-Star22-X22"> Multiplier Star | `4% (1/25)` |
+|<img src="https://i.ibb.co/XyjVhmx/ExpStar.png" alt="ExpStar" height="22"> Exp Star | `0,57% (1/175)` |
+</details>
