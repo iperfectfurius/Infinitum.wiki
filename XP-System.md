@@ -169,7 +169,7 @@ Fishing XP depends on the looted items when catch anything.<br>
 **XP formula** for fishing is: `(((FishRarity * 5) + 1 )* 3.5) + (FishValue / 250)) * Quantity` .
 
 <details>
-<summary>Chances of Multipliers Stars <img src="https://i.ibb.co/R048QpY/Multiplier-Star22-X22.png" alt="Multiplier-Star22-X22"> </summary>
+<summary>Chances of Stars <img src="https://i.ibb.co/R048QpY/Multiplier-Star22-X22.png" alt="Multiplier-Star22-X22"> </summary>
 
 | Name | Chance |
 |:---:|:---:|
