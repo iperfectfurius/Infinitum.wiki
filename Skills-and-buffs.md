@@ -23,5 +23,5 @@ Each level increases cost for next level on same skill. Cost is calculated follo
 | Mana Consumption | 60 | 5%(3) | -1% | 99 |
 | Summon Capacity | 1250 | 100%(1250) | +1 | 9999 |
 | Sumon Damage | 60 | 5%(3) | +1% | 9999 |
-
-
+| Armor Penetration | 1000 | 25%(250) | +1 | 9999 |
+| Grab Range | 10 | 15%(1.5) | +1 Tile | 9999 |
